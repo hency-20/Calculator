@@ -1,0 +1,72 @@
+table,
+tr,
+td {
+  border: 1px solid black;
+  border-radius: 10px;
+  text-align: center;
+}
+h1{
+  text-align: center;
+  margin-top: 100px;
+}
+
+#screen{
+  border: 3px solid black;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100px;
+  width: 540px;
+
+}
+
+button{
+  font-size: 1.5rem;
+  height: 60px;
+  width: 100px;
+}
+
+td {
+  height: 60px;
+  width: 100px;
+}
+
+table {
+  border: 2px solid black;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgb(20, 19, 19);
+}
+
+textarea {
+  margin-top: 100px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 530px;
+  border: 3px solid black;
+}
+
+td:hover {
+  background-color: rgb(43, 42, 44);
+}
+
+.equal {
+  background-color: rgb(9, 170, 9);
+}
+
+/* #clear-btn{
+  height: 200px;
+  width: 110px;
+} */
+
+#sign{
+  width: 220px;
+  background-color: green;
+}
+
+#op{
+  height: 60px;
+  width: 110px;
+
+}
